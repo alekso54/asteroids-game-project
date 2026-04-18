@@ -11,3 +11,4 @@ wheels/
 
 # Asteroid game python 3.13
 game_state.jsonl 
+game_events.jsonl
